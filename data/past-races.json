@@ -60,5 +60,17 @@
     "name": "Trick or Trot 3k",
     "distance": "3k",
     "time": "16:26"
+  },
+  {
+    "date": "2026-11-08",
+    "name": "Manchester City Marathon",
+    "distance": "Marathon",
+    "time": "5:25:36"
+  },
+  {
+    "date": "2026-11-26",
+    "name": "Fisher Cats Thanksgiving 5k",
+    "distance": "5k",
+    "time": "27:36"
   }
 ]
